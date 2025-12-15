@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Minha Lista de Tarefas</h1>
+
+        <form id="nova-tarefa-form" class="form-container">
+            <input type="text" id="descricao-tarefa" placeholder="O que precisa ser feito?" required>
+            <input type="number" id="prioridade-tarefa" placeholder="Prioridade" value="3" min="1" max="5">
+            <button type="submit">Adicionar</button>
+        </form>
+
+        <ul id="lista-tarefas">
+            <!-- insercao tarefas -> script.js -->
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+-- =================================================================
+-- SCRIPT DE BANCO DE DADOS PARA O PROJETO DE TAREFAS (TO-DO LIST)
+-- =================================================================
+
+-- 1. Crie o banco de dados (se ainda não existir)
+CREATE DATABASE IF NOT EXISTS rest_api_db;
+
+-- 2. Selecione o banco de dados para usar
+USE rest_api_db;
+
+-- 3. Apague a tabela antiga de tarefas, se ela existir (para um ambiente limpo)
+DROP TABLE IF EXISTS tarefa;
+
+-- 4. Crie a nova tabela 'tarefa'
+CREATE TABLE tarefa (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    descricao VARCHAR(255) NOT NULL,
+    concluida BOOLEAN NOT NULL DEFAULT FALSE,
+    prioridade INT
+);
+
+-- 5. (Opcional) Insira alguns dados de exemplo para teste inicial
+INSERT INTO tarefa (descricao, concluida, prioridade) VALUES ('Configurar o ambiente de desenvolvimento', true, 1);
+INSERT INTO tarefa (descricao, prioridade) VALUES ('Testar a nova API de tarefas', 2);
+INSERT INTO tarefa (descricao, prioridade) VALUES ('Implementar novas funcionalidades', 3);
